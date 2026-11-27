@@ -7,8 +7,15 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews. Live GitHub contribution graph for the last year.">
+  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews.">
 </picture>
+
+<a href="https://github.com/Mendzyy">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg">
+  <img src="./assets/contributions-light.svg" width="100%" alt="GitHub contribution graph for the last year, refreshed hourly, with current streak, longest streak, active days and best day.">
+</picture>
+</a>
 
 <br>
 
