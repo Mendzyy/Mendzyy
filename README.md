@@ -1,8 +1,14 @@
 <a href="https://www.hyb-falcon.com">
-  <img src="./assets/header.svg" width="100%" alt="Chirag Mendapara, founder of HybFalcon Digital. One codebase. Every platform. Built to last. Ionic, Capacitor, Cordova to Capacitor migration, SAP UI5 and Fiori.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <img src="./assets/header-light.svg" width="100%" alt="Chirag Mendapara, founder of HybFalcon Digital. One codebase. Every platform. Built to last. Ionic, Capacitor, Cordova to Capacitor migration, SAP UI5 and Fiori.">
+</picture>
 </a>
 
-<img src="./assets/stats.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars from 8 verified Upwork reviews. 7 apps and platforms in production. Fluent English and German.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews. 7 apps and platforms in production.">
+</picture>
 
 <br>
 
@@ -13,19 +19,31 @@ I'm Chirag Mendapara, founder of [HybFalcon Digital](https://www.hyb-falcon.com)
 ## Shipped, and still shipping
 
 <a href="https://www.hyb-falcon.com/work">
-  <img src="./assets/work-fitness.svg" width="100%" alt="Featured case study: Fitness Driller, an Ionic, Capacitor and Angular workout app for iOS and Android with Chromecast and RevenueCat. App size reduced from 50 MB to 30 MB. Client rating 5.0.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-fitness-dark.svg">
+  <img src="./assets/work-fitness-light.svg" width="100%" alt="Featured case study: Fitness Driller, an Ionic, Capacitor and Angular workout app for iOS and Android with Chromecast and RevenueCat. App size reduced from 50 MB to 30 MB. Client rating 5.0.">
+</picture>
 </a>
 
 <a href="https://www.hyb-falcon.com/products">
-  <img src="./assets/work-germanvault.svg" width="100%" alt="Our own product: GermanVault, a German learning app for Android covering A1 to B2 with verbs across 9 tenses, AI quizzes, spaced repetition and 27 badges. Fully offline after first load.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-germanvault-dark.svg">
+  <img src="./assets/work-germanvault-light.svg" width="100%" alt="Our own product: GermanVault, a German learning app for Android covering A1 to B2 with verbs across 9 tenses, AI quizzes, spaced repetition and 27 badges. Fully offline after first load.">
+</picture>
 </a>
 
 <a href="https://www.hyb-falcon.com/work">
-  <img src="./assets/work-apps.svg" width="100%" alt="okey: smart access control, built with Ionic, Vue and Amazon Cognito. CleanProtect: hygiene and safety management, built with Ionic and Angular. Lickety Split: a musical timer that turns kids' tasks into a game, built with Ionic and Angular.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-apps-dark.svg">
+  <img src="./assets/work-apps-light.svg" width="100%" alt="okey: smart access control, built with Ionic, Vue and Amazon Cognito. CleanProtect: hygiene and safety management, built with Ionic and Angular. Lickety Split: a musical timer that turns kids' tasks into a game, built with Ionic and Angular.">
+</picture>
 </a>
 
 <a href="https://www.hyb-falcon.com/work">
-  <img src="./assets/work-web.svg" width="100%" alt="Web platforms: Weingut Stefan Falk, an online store for a Franconian wine maker. Voltario, investing in battery-storage projects. Good Gov AI, human-centered AI for campaigns.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-web-dark.svg">
+  <img src="./assets/work-web-light.svg" width="100%" alt="Web platforms: Weingut Stefan Falk, an online store for a Franconian wine maker. Voltario, investing in battery-storage projects. Good Gov AI, human-centered AI for campaigns.">
+</picture>
 </a>
 
 > "Chirag was easy to work with and delivered great work."
@@ -35,7 +53,10 @@ I'm Chirag Mendapara, founder of [HybFalcon Digital](https://www.hyb-falcon.com)
 
 ## Toolbox
 
-<img src="./assets/stack.svg" width="100%" alt="Hybrid and mobile: Ionic, Capacitor, Cordova, Flutter, Swift, Kotlin. Web frontend: Angular, Vue, React, Next.js, Nuxt, TypeScript. SAP: UI5, Fiori, ABAP, CDS Views, OData / Gateway, BOPF. Backend and platforms: Node.js, Elixir, Phoenix, Supabase, Stripe, RevenueCat. AI-assisted: Claude Code, Cursor, Lovable.">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-light.svg" width="100%" alt="Hybrid and mobile: Ionic, Capacitor, Cordova, Flutter, Swift, Kotlin. Web frontend: Angular, Vue, React, Next.js, Nuxt, TypeScript. SAP: UI5, Fiori, ABAP, CDS Views, OData / Gateway, BOPF. Backend and platforms: Node.js, Elixir, Phoenix, Supabase, Stripe, RevenueCat. AI-assisted: Claude Code, Cursor, Lovable.">
+</picture>
 
 <sub>Native plugins on this profile: <a href="https://github.com/Mendzyy/capacitor-chromecast"><code>capacitor-chromecast</code></a> · <a href="https://github.com/Mendzyy/capacitor-plugin-printer"><code>capacitor-plugin-printer</code></a> · <a href="https://github.com/Mendzyy/fcm"><code>fcm</code></a></sub>
 
