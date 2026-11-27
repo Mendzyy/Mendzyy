@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews. 7 apps and platforms in production.">
+  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews. Live GitHub contribution graph for the last year.">
 </picture>
 
 <br>
