@@ -6,8 +6,8 @@
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg">
+  <img src="./assets/numbers-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews.">
 </picture>
 
 <a href="https://github.com/Mendzyy">

@@ -1,6 +1,6 @@
 """Regenerates the stats strip and the full-width contribution graph.
 
-Writes assets/stats-{light,dark}.svg and assets/contributions-{light,dark}.svg.
+Writes assets/numbers-{light,dark}.svg and assets/contributions-{light,dark}.svg.
 Run by .github/workflows/contributions.yml. Needs GITHUB_TOKEN and GH_LOGIN.
 """
 import datetime, json, os, pathlib, urllib.request
@@ -162,6 +162,6 @@ def render_graph(t, cal):
 if __name__ == "__main__":
     cal = fetch()
     for name, t in THEMES.items():
-        (OUT / f"stats-{name}.svg").write_text(render_stats(t))
+        (OUT / f"numbers-{name}.svg").write_text(render_stats(t))
         (OUT / f"contributions-{name}.svg").write_text(render_graph(t, cal))
     print(f"{cal['totalContributions']} contributions, {len(cal['weeks'])} weeks")
