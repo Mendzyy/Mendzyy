@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Chirag Mendapara, founder of HybFalcon Digital — One codebase. Every platform. Built to last.</title>
+  <desc id="d">Software engineering for mobile, web and SAP: Ionic and Capacitor apps, Cordova to Capacitor migration, SAP UI5 and Fiori.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050818"/>
+      <stop offset="1" stop-color="#0A1238"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4D74FF"/>
+      <stop offset="1" stop-color="#7FCBFF"/>
+    </linearGradient>
+    <linearGradient id="tileA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B37F0"/>
+      <stop offset="1" stop-color="#4D74FF"/>
+    </linearGradient>
+    <linearGradient id="tileB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3D8BFF"/>
+      <stop offset="1" stop-color="#7FCBFF"/>
+    </linearGradient>
+    <radialGradient id="fade" cx="0.75" cy="0.5" r="0.75">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#8FB0FF" fill-opacity="0.22"/>
+    </pattern>
+    <mask id="dotMask"><rect width="1200" height="420" fill="url(#fade)"/></mask>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <clipPath id="card"><rect width="1200" height="420" rx="28"/></clipPath>
+    <clipPath id="screen"><rect x="914" y="62" width="196" height="296" rx="22"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .glowA { animation: driftA 14s ease-in-out infinite alternate; }
+    .glowB { animation: driftB 18s ease-in-out infinite alternate; }
+    .pulse { animation: pulse 2.4s ease-out infinite; transform-origin: 70px 62px; }
+    .rise  { opacity: 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
+    .r1 { animation-delay: .1s } .r2 { animation-delay: .22s } .r3 { animation-delay: .34s } .r4 { animation-delay: .46s } .r5 { animation-delay: .65s }
+    .tile  { opacity: 0; animation: rise .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    .t1 { animation-delay: .7s } .t2 { animation-delay: .85s } .t3 { animation-delay: 1s }
+    .t4 { animation-delay: 1.15s } .t5 { animation-delay: 1.3s } .t6 { animation-delay: 1.45s }
+    .spark { stroke-dasharray: 120; stroke-dashoffset: 120; animation: draw 1.6s ease-out 1.6s forwards; }
+    .float { animation: float 7s ease-in-out infinite; }
+    .ring  { transform-origin: 1012px 210px; animation: spin 40s linear infinite; }
+    @keyframes driftA { to { transform: translate(60px, 30px); } }
+    @keyframes driftB { to { transform: translate(-70px, -30px); } }
+    @keyframes pulse  { 0% { transform: scale(1); opacity: .7 } 100% { transform: scale(3.2); opacity: 0 } }
+    @keyframes rise   { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    @keyframes draw   { to { stroke-dashoffset: 0 } }
+    @keyframes float  { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+    @keyframes spin   { to { transform: rotate(360deg) } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .rise, .tile { opacity: 1; }
+      .spark { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle class="glowA" cx="900" cy="120" r="180" fill="#1B37F0" opacity="0.7"/>
+      <circle class="glowB" cx="1100" cy="360" r="150" fill="#2FA0FF" opacity="0.35"/>
+      <circle cx="100" cy="470" r="140" fill="#1B37F0" opacity="0.28"/>
+    </g>
+    <rect width="1200" height="420" fill="url(#dots)" mask="url(#dotMask)"/>
+
+    <!-- orbit ring behind the phone, echoing the brand mark -->
+    <g class="ring" fill="none">
+      <circle cx="1012" cy="210" r="186" stroke="#4D74FF" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 12"/>
+      <circle cx="1012" cy="24" r="4" fill="#7FCBFF"/>
+    </g>
+
+    <!-- eyebrow -->
+    <g class="rise r1">
+      <circle class="pulse" cx="70" cy="62" r="5" fill="#4D74FF"/>
+      <circle cx="70" cy="62" r="5" fill="#6E8FFF"/>
+      <text x="88" y="67" class="mono" font-size="14" letter-spacing="2.4" fill="#A9B8E0">HYBFALCON DIGITAL  ·  FOUNDER-LED  ·  EN / DE</text>
+    </g>
+
+    <!-- headline -->
+    <text x="62" y="146" class="sans rise r2" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#F5F7FF">One codebase.</text>
+    <text x="62" y="210" class="sans rise r3" font-size="58" font-weight="700" letter-spacing="-1.8" fill="#F5F7FF">Every platform.</text>
+    <text x="62" y="274" class="sans rise r4" font-size="58" font-weight="700" letter-spacing="-1.8" fill="url(#ink)">Built to last.</text>
+
+    <!-- byline -->
+    <g class="rise r5">
+      <rect x="64" y="308" width="44" height="2" fill="#4D74FF"/>
+      <text x="64" y="345" class="sans" font-size="22" font-weight="600" fill="#F5F7FF">Chirag Mendapara<tspan fill="#8E9CC4" font-weight="400">  ·  Founder, HybFalcon Digital</tspan></text>
+      <text x="64" y="376" class="mono" font-size="14.5" fill="#8E9CC4">Ionic · Capacitor · Cordova → Capacitor  /  SAP UI5 · Fiori</text>
+    </g>
+
+    <!-- phone -->
+    <g class="float">
+      <rect x="904" y="52" width="216" height="316" rx="30" fill="#070B1F" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5"/>
+      <rect x="914" y="62" width="196" height="296" rx="22" fill="#0E1533"/>
+      <rect x="982" y="70" width="60" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.18"/>
+      <g clip-path="url(#screen)">
+        <rect x="930" y="94" width="78" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.55"/>
+        <rect x="930" y="110" width="46" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.2"/>
+
+        <g class="tile t1">
+          <rect x="930" y="134" width="78" height="78" rx="12" fill="url(#tileA)"/>
+          <text x="942" y="182" class="sans" font-size="26" font-weight="700" fill="#fff">4.9</text>
+          <text x="943" y="201" class="sans" font-size="11" fill="#fff" fill-opacity="0.8">★★★★★</text>
+        </g>
+        <g class="tile t2">
+          <rect x="1016" y="134" width="78" height="78" rx="12" fill="#172048" stroke="#FFFFFF" stroke-opacity="0.08"/>
+          <path class="spark" d="M1028 190 L1042 178 L1054 184 L1066 162 L1082 156" fill="none" stroke="#7FCBFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="1028" y="146" width="30" height="5" rx="2.5" fill="#fff" fill-opacity="0.35"/>
+        </g>
+        <g class="tile t3">
+          <rect x="930" y="220" width="78" height="78" rx="12" fill="#172048" stroke="#FFFFFF" stroke-opacity="0.08"/>
+          <rect x="942" y="270" width="8" height="16" rx="2" fill="#4D74FF"/>
+          <rect x="956" y="258" width="8" height="28" rx="2" fill="#4D74FF"/>
+          <rect x="970" y="246" width="8" height="40" rx="2" fill="#6E8FFF"/>
+          <rect x="984" y="236" width="8" height="50" rx="2" fill="#7FCBFF"/>
+        </g>
+        <g class="tile t4">
+          <rect x="1016" y="220" width="78" height="78" rx="12" fill="url(#tileB)"/>
+          <path d="M1043 259 l8 8 l16 -18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g class="tile t5">
+          <rect x="930" y="306" width="78" height="60" rx="12" fill="#172048" stroke="#FFFFFF" stroke-opacity="0.08"/>
+          <rect x="942" y="320" width="40" height="5" rx="2.5" fill="#fff" fill-opacity="0.35"/>
+          <rect x="942" y="332" width="54" height="5" rx="2.5" fill="#fff" fill-opacity="0.18"/>
+        </g>
+        <g class="tile t6">
+          <rect x="1016" y="306" width="78" height="60" rx="12" fill="#172048" stroke="#FFFFFF" stroke-opacity="0.08"/>
+          <rect x="1028" y="320" width="32" height="5" rx="2.5" fill="#fff" fill-opacity="0.35"/>
+          <rect x="1028" y="332" width="48" height="5" rx="2.5" fill="#fff" fill-opacity="0.18"/>
+        </g>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="27.25" fill="none" stroke="#8FB0FF" stroke-opacity="0.16" stroke-width="1.5"/>
+  </g>
+</svg>
