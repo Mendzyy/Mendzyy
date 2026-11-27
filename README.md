@@ -5,10 +5,7 @@
 </picture>
 </a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/numbers-dark.svg">
-  <img src="./assets/numbers-light.svg" width="100%" alt="8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews.">
-</picture>
+<p align="center">━━━━━━━━━━━━&nbsp;&nbsp;&nbsp;✦&nbsp;&nbsp;&nbsp;━━━━━━━━━━━━</p>
 
 <a href="https://github.com/Mendzyy">
 <picture>

@@ -1,6 +1,6 @@
-"""Regenerates the stats strip and the full-width contribution graph.
+"""Regenerates the full-width contribution graph.
 
-Writes assets/numbers-{light,dark}.svg and assets/contributions-{light,dark}.svg.
+Writes assets/contributions-{light,dark}.svg.
 Run by .github/workflows/contributions.yml. Needs GITHUB_TOKEN and GH_LOGIN.
 """
 import datetime, json, os, pathlib, urllib.request
@@ -60,18 +60,6 @@ def head(t, w, h, title, desc, ink_x2):
 def card(t, w, h, rx=22):
     return f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{rx}" fill="url(#card)" stroke="{t["border"]}" stroke-opacity="0.10" stroke-width="1.5"/>'
 
-
-def render_stats(t):
-    def tile(x, big, label, n):
-        return f"""  <g class="rise d{n}" transform="translate({x} 0)">
-    {card(t, 588, 140)}
-    <text x="30" y="76" class="sans" font-size="52" font-weight="700" letter-spacing="-1.5" fill="url(#ink)">{big}</text>
-    <text x="30" y="110" class="sans" font-size="15" fill="{t['muted']}">{label}</text>
-  </g>
-"""
-    return (head(t, 1200, 140, "HybFalcon Digital in numbers", "8+ years building hybrid apps. 4.9 stars average from 8 verified Upwork reviews.", 220)
-            + tile(0, "8+", "years building hybrid apps with Ionic, Cordova and Capacitor", 1)
-            + tile(612, "4.9★", "average from 8 verified Upwork reviews", 2) + "</svg>\n")
 
 
 def streaks(days):
@@ -162,6 +150,5 @@ def render_graph(t, cal):
 if __name__ == "__main__":
     cal = fetch()
     for name, t in THEMES.items():
-        (OUT / f"numbers-{name}.svg").write_text(render_stats(t))
         (OUT / f"contributions-{name}.svg").write_text(render_graph(t, cal))
     print(f"{cal['totalContributions']} contributions, {len(cal['weeks'])} weeks")
